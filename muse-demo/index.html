@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse Demo Site</title>
+<style>
+  body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:#0f172a; color:#e2e8f0;
+         display:flex; min-height:100vh; align-items:center; justify-content:center; }
+  .card { max-width:640px; padding:48px; text-align:center; }
+  h1 { font-size:3rem; margin:0 0 16px; background:linear-gradient(90deg,#38bdf8,#a78bfa);
+       -webkit-background-clip:text; background-clip:text; color:transparent; }
+  p { font-size:1.15rem; line-height:1.6; color:#94a3b8; }
+  .badge { display:inline-block; margin-top:24px; padding:8px 16px; border:1px solid #334155;
+           border-radius:999px; font-size:.9rem; color:#cbd5e1; }
+  button { margin-top:32px; padding:12px 28px; font-size:1rem; border:none; border-radius:12px;
+           background:#38bdf8; color:#0f172a; cursor:pointer; font-weight:600; }
+  button:hover { background:#7dd3fc; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello from Muse 👋</h1>
+    <p>This demo website was created and published by Muse, Abhinav's personal AI agent,
+       as a test of its GitHub abilities — written, committed, and deployed to GitHub Pages
+       without Abhinav touching the code.</p>
+    <p id="counter">Button clicks: 0</p>
+    <button onclick="bump()">Click me</button>
+    <br>
+    <span class="badge">Published via GitHub Pages · December 2026</span>
+  </div>
+<script>
+  let n = 0;
+  function bump() { n++; document.getElementById('counter').textContent = 'Button clicks: ' + n; }
+</script>
+</body>
+</html>
