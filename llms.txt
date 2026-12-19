@@ -20,6 +20,6 @@ AI can write code. Making it trustworthy is the hard part.
 - Kiro: https://kiro.dev
 - GitHub: https://github.com/abhinavagrawal1995/
 - LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
-- Writing: The Pragmatic AI Guide (Substack) — https://substack.com/@abhinavagrawal1995
+- Writing: The Pragmatic Tinker’s Guide to AI (Substack) — https://substack.com/@pragmatictinkerer
 - Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
-- Email: abhinavagrawal1995@gmail.com
+- Email: pragmatictinkerer@gmail.com
