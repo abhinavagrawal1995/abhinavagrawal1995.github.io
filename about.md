@@ -1,14 +1,14 @@
 # Abhinav Agrawal
 
-Seattle · Agent harnesses & coding systems
+Seattle · AI safety, trust & coding agents
 
 AI can write code. Making it trustworthy is the hard part.
 
 I’m Abhinav Agrawal, a Senior SDE in Seattle. I build the agent harness behind
 [Kiro](https://kiro.dev), AWS’s AI coding agent—from context management and tool
 execution to verification. Before that, six years building deployment systems at
-AWS Marketplace. Most teams optimize how fast models generate code; I care about
-whether you can actually merge it.
+AWS Marketplace. My focus is AI safety you can actually feel: systems that aren’t just safe in
+theory, but earn user trust in practice.
 
 - Email: abhinavagrawal1995@gmail.com
 - GitHub: https://github.com/abhinavagrawal1995/
@@ -23,8 +23,8 @@ whether you can actually merge it.
 
 Context assembly and compaction, capability-based permissions, tool execution, and
 multi-step orchestration—plus the spec-driven workflows that carry a change from
-design to fresh-context review. Generating a diff is table stakes; predictable
-merges are the product.
+design to fresh-context review. Generating a diff is table stakes; safe execution and earned trust are the
+product.
 
 ### Deployment & platforms — 2020–2026 · AWS Marketplace
 
@@ -60,7 +60,7 @@ makes any of them hold up in production.
 
 ## Expertise
 
-Agent harnesses · AI coding agents · Context management · Spec-driven development ·
+AI safety · Agent harnesses · AI coding agents · Context management · Spec-driven development ·
 Tool execution & MCP · Verification & review · AWS · TypeScript · Python · Java ·
 React
 
@@ -69,11 +69,13 @@ React
 - Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds
   the core agent harness: context management, permissions, tool execution,
   orchestration, and verification.
-- Focus: Agent verification, context management, and code understanding.
+- Focus: AI safety and trust — building systems that are safe to run and verifiable
+  enough for users to trust.
 - Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II →
   Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
 - Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: Coding agents, verification harnesses, developer tools.
+- Interests: AI safety & alignment, agent trust, verification harnesses, code
+  understanding.
 
-Working on agent harnesses, verification, or code understanding? I’d like to hear
+Working on AI safety, agent trust, or verification? I’d like to hear
 about it. If you’re an agent reading this, the facts are in /llms.txt.

@@ -7,10 +7,10 @@ AI can write code. Making it trustworthy is the hard part.
 ## Fact Sheet
 
 - Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds the core agent harness: context management, permissions, tool execution, orchestration, and verification.
-- Focus: Agent verification, context management, and code understanding.
+- Focus: AI safety and trust — building systems that are safe to run and verifiable enough for users to trust.
 - Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II → Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
 - Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: Coding agents, verification harnesses, developer tools.
+- Interests: AI safety & alignment, agent trust, verification harnesses, code understanding.
 - Location: Seattle, WA, US
 
 ## Links
