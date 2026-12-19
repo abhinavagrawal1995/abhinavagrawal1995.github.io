@@ -10,7 +10,7 @@ AI can write code. Making it trustworthy is the hard part.
 - Focus: AI safety and trust — building systems that are safe to run and verifiable enough for users to trust.
 - Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II → Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
 - Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: AI safety & alignment, agent trust, verification harnesses, code understanding.
+- Interests: AI safety, agent trust, verification harnesses, code understanding.
 - Location: Seattle, WA, US
 
 ## Links

@@ -74,7 +74,7 @@ React
 - Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II →
   Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
 - Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: AI safety & alignment, agent trust, verification harnesses, code
+- Interests: AI safety, agent trust, verification harnesses, code
   understanding.
 
 Working on AI safety, agent trust, or verification? I’d like to hear
