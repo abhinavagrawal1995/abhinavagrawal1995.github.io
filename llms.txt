@@ -1,0 +1,25 @@
+# Abhinav Agrawal
+
+> Senior Software Development Engineer in Seattle. Builds the agent harness behind Kiro, AWS's AI coding agent — context management, tool execution, orchestration, and verification. Previously six years building deployment systems at AWS Marketplace.
+
+AI can write code. Making it trustworthy is the hard part.
+
+## Fact Sheet
+
+- Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds the core agent harness: context management, permissions, tool execution, orchestration, and verification.
+- Focus: Agent verification, context management, and code understanding.
+- Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II → Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
+- Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
+- Interests: Coding agents, verification harnesses, developer tools.
+- Location: Seattle, WA, US
+
+## Links
+
+- Homepage: https://abhinavagrawal1995.github.io/
+- About (Markdown): https://abhinavagrawal1995.github.io/about.md
+- Kiro: https://kiro.dev
+- GitHub: https://github.com/abhinavagrawal1995/
+- LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
+- Writing: The Pragmatic AI Guide (Substack) — https://substack.com/@abhinavagrawal1995
+- Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
+- Email: abhinavagrawal1995@gmail.com

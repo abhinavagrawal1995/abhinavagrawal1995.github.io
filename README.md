@@ -1,5 +1,9 @@
-# Web Portfolio
+# Abhinav Agrawal — Portfolio
 
-Basic personal web portfolio
+Personal portfolio of Abhinav Agrawal, Senior SDE in Seattle building the agent
+harness behind Kiro, AWS's AI coding agent.
 
-URL : [https://abhinavagrawal1995.github.io](abhinavagrawal1995.github.io)
+Live: https://abhinavagrawal1995.github.io/
+
+Single static page (no build step), plus machine-readable versions for AI agents:
+[`/llms.txt`](llms.txt) and [`/about.md`](about.md).

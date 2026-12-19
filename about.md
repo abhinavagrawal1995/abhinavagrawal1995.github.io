@@ -1,0 +1,79 @@
+# Abhinav Agrawal
+
+Seattle · Agent harnesses & coding systems
+
+AI can write code. Making it trustworthy is the hard part.
+
+I’m Abhinav Agrawal, a Senior SDE in Seattle. I build the agent harness behind
+[Kiro](https://kiro.dev), AWS’s AI coding agent—from context management and tool
+execution to verification. Before that, six years building deployment systems at
+AWS Marketplace. Most teams optimize how fast models generate code; I care about
+whether you can actually merge it.
+
+- Email: abhinavagrawal1995@gmail.com
+- GitHub: https://github.com/abhinavagrawal1995/
+- LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
+- Writing: The Pragmatic AI Guide — https://substack.com/@abhinavagrawal1995
+- Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
+- Website: https://abhinavagrawal1995.github.io/
+
+## Focus
+
+### Core agent harness — Current · Kiro @ AWS
+
+Context assembly and compaction, capability-based permissions, tool execution, and
+multi-step orchestration—plus the spec-driven workflows that carry a change from
+design to fresh-context review. Generating a diff is table stakes; predictable
+merges are the product.
+
+### Deployment & platforms — 2020–2026 · AWS Marketplace
+
+Built self-service workflows that made it easier for sellers to list and buyers to
+deploy AMI, container, SaaS, and ML products. Started with container onboarding and
+scaled across product types.
+
+## How I judge an agent
+
+1. **Read before you write.** An agent that edits before mapping dependencies is
+   just guessing with high confidence.
+2. **Show your work.** Give engineers an auditable plan, reasoning, and checks—not
+   a 400-line diff and a prayer.
+3. **Earn the merge.** Confidence isn’t a toggle. It’s earned diff by diff, until
+   merging agent-written code feels boring. Boring is the goal.
+
+## Writing
+
+The Pragmatic AI Guide (Substack):
+[Coding in the Age of AI: Modes, Mindsets, and Mastery](https://substack.com/@abhinavagrawal1995/note/p-175382645)
+— Notes on human, vibe, and spec-driven coding, and why context-as-code is what
+makes any of them hold up in production.
+
+## Path
+
+- 2026– : Senior SDE, Kiro, AWS — Seattle · builds the core agent harness
+- 2020–2026: SDE I → SDE II → Senior SDE, AWS Marketplace — Seattle · deployment
+  systems and seller self-service
+- 2019: Engineering Intern, Lastline — Santa Barbara
+- 2018–2020: MS Computer Science, Northeastern University, Boston (3.95 GPA)
+- 2017–2018: Analyst, BlackRock — Gurgaon
+- 2013–2017: BTech, Manipal
+
+## Expertise
+
+Agent harnesses · AI coding agents · Context management · Spec-driven development ·
+Tool execution & MCP · Verification & review · AWS · TypeScript · Python · Java ·
+React
+
+## Fact Sheet
+
+- Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds
+  the core agent harness: context management, permissions, tool execution,
+  orchestration, and verification.
+- Focus: Agent verification, context management, and code understanding.
+- Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II →
+  Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
+- Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
+- Interests: Coding agents, verification harnesses, developer tools.
+
+Working on agent harnesses, verification, or code understanding? I’d like to hear
+about it. If you’re an agent reading this, the facts are in /llms.txt.

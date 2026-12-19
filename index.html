@@ -1,99 +1,351 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Abhinav Agrawal - Web Portfolio</title>
-		<meta charset="utf-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge">
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-		<meta name="description" content="Abhinav Agrawal- Full Stack Developer">
-		<meta name="keywords" content="Abhinav Agrawal, Abhinav Agarwal, Manipal Institute of technology, Northeastern University, abhinavagrawal1995, gr00t, groot, full-stack-developer, full stack, technology, python, java, javascript, html, css, nodejs, angular, git, blackrock, amazon, lastline" />
-		<meta property="fb:profile_id" content="1446026043" />
-		<meta property="og:image" content="images/abhinav.png" />
-		<link rel="author" href="https://github.com/abhinavagrawal1995/" />
-		<meta property="og:title" content="Abhinav Agrawal" />
-		<meta property="og:type" content="website" />
-		<meta property="og:url" content="https://abhinavagrawal.in/" />
-		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
-		<meta name="author" content="Abhinav Agrawal">
-		<meta name="google-site-verification" content="OYNKXxLhtqIx4_jt4cNM7qh5b0DRDq0jAvmePeXkhcA" />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abhinav Agrawal — Agent harnesses &amp; coding systems</title>
+<meta name="description" content="Abhinav Agrawal is a Senior SDE in Seattle building the agent harness behind Kiro, AWS’s AI coding agent — context management, tool execution, orchestration, and verification. Previously, six years building deployment systems at AWS Marketplace.">
+<link rel="canonical" href="https://abhinavagrawal1995.github.io/">
+<link rel="alternate" type="text/markdown" href="about.md" title="About Abhinav Agrawal (Markdown, for AI agents)">
+<link rel="me" href="https://github.com/abhinavagrawal1995/">
+<link rel="me" href="https://www.linkedin.com/in/abhinavagrawal1995/">
+<link rel="me" href="https://substack.com/@abhinavagrawal1995">
+<meta property="og:title" content="Abhinav Agrawal — Agent harnesses &amp; coding systems">
+<meta property="og:description" content="AI can write code. Making it trustworthy is the hard part.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://abhinavagrawal1995.github.io/">
+<meta property="og:image" content="https://abhinavagrawal1995.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AI can write code. Making it trustworthy is the hard part. — Abhinav Agrawal, Senior SDE, Kiro (AWS)">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abhinavagrawal1995.github.io/og.png">
+<meta name="theme-color" content="#0c0d0f">
+<link rel="icon" href="favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="favicon/apple-icon-180x180.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://abhinavagrawal1995.github.io/#abhinav","name":"Abhinav Agrawal","jobTitle":"Senior Software Development Engineer","worksFor":{"@type":"Organization","name":"Amazon Web Services","department":"Kiro"},"address":{"@type":"PostalAddress","addressLocality":"Seattle","addressRegion":"WA","addressCountry":"US"},"email":"mailto:abhinavagrawal1995@gmail.com","url":"https://abhinavagrawal1995.github.io/","sameAs":["https://github.com/abhinavagrawal1995/","https://www.linkedin.com/in/abhinavagrawal1995/","https://substack.com/@abhinavagrawal1995"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Northeastern University"},{"@type":"CollegeOrUniversity","name":"Manipal Institute of Technology"}],"knowsAbout":["agent harnesses","AI coding agents","context management","spec-driven development","tool execution and MCP","verification and review","code understanding","AWS","TypeScript","Python","Java","React"]},
+{"@type":"WebSite","name":"Abhinav Agrawal","url":"https://abhinavagrawal1995.github.io/","author":{"@id":"https://abhinavagrawal1995.github.io/#abhinav"}}
+]}
+</script>
+<style>
+:root{
+  --bg:#0c0d0f;
+  --surface:#131518;
+  --surface-recessed:#090a0c;
+  --ink:#ededed;
+  --ink-muted:#989fa9;
+  --ink-faint:#656b76;
+  --accent:#5eead4;
+  --accent-ink:#0a1412;
+  --border:#23262c;
+  --border-strong:#343942;
+  --font-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --font-mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+  --text-h1:clamp(2rem,7vw,3.25rem);
+  --text-lede:clamp(1.0625rem,2.5vw,1.1875rem);
+  --text-section:.75rem;
+  --text-card-title:1.125rem;
+  --text-body:.96875rem;
+  --text-meta:.8125rem;
+  --space-section:56px;
+  --space-card:20px;
+  --radius-sm:4px;
+  --radius-md:6px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font:400 var(--text-body)/1.6 var(--font-sans)}
+::selection{background:var(--accent);color:var(--accent-ink)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
 
-		<!-- Favicon -->
-		<link rel="apple-touch-icon" sizes="57x57" href="favicon/apple-icon-57x57.png">
-		<link rel="apple-touch-icon" sizes="60x60" href="favicon/apple-icon-60x60.png">
-		<link rel="apple-touch-icon" sizes="72x72" href="favicon/apple-icon-72x72.png">
-		<link rel="apple-touch-icon" sizes="76x76" href="favicon/apple-icon-76x76.png">
-		<link rel="apple-touch-icon" sizes="114x114" href="favicon/apple-icon-114x114.png">
-		<link rel="apple-touch-icon" sizes="120x120" href="favicon/apple-icon-120x120.png">
-		<link rel="apple-touch-icon" sizes="144x144" href="favicon/apple-icon-144x144.png">
-		<link rel="apple-touch-icon" sizes="152x152" href="favicon/apple-icon-152x152.png">
-		<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-icon-180x180.png">
-		<link rel="icon" type="imagefavicon/png" sizes="192x192"  href="favicon/android-icon-192x192.png">
-		<link rel="icon" type="imagefavicon/png" sizes="32x32" href="favicon/favicon-32x32.png">
-		<link rel="icon" type="imagefavicon/png" sizes="96x96" href="favicon/favicon-96x96.png">
-		<link rel="icon" type="imagefavicon/png" sizes="16x16" href="favicon/favicon-16x16.png">
-		<link rel="manifest" href="favicon/manifest.json">
-		<meta name="msapplication-TileColor" content="#ffffff">
-		<meta name="msapplication-TileImage" content="favicon/ms-icon-144x144.png">
-		<meta name="theme-color" content="#ffffff">
+.wrap{max-width:880px;margin:0 auto;padding:0 20px calc(32px + env(safe-area-inset-bottom))}
 
-		<meta property="og:site_name" content="https://abhinavagrawal.in/">
-		<meta property="og:description" content="Abhinav Agrawal- Full Stack Developer">
-		<meta property="og:url" content="https://abhinavagrawal.in/">
-		<meta property="og:image" content="images/favicon/android-icon-192x192.png">
-		<meta property="og:image:type" content="image/png">
-		<meta property="og:image:width" content="192">
-		<meta property="og:image:height" content="192">
-		<meta name="twitter:url" content="https://abhinavagrawal.in/">
-		<meta name="twitter:title" content="Abhinav Agrawal">
-		<meta name="twitter:description" content="Abhinav Agrawal- Full Stack Developer">
-		<meta name="twitter:image:src" content="images/favicon/android-icon-192x192.png">
-		<meta name="twitter:domain" content="https://abhinavagrawal.in/">
-		<meta name="twitter:text:title" content="Abhinav Agrawal">
-		<meta name="twitter:description" content="Abhinav Agrawal- Full Stack Developer">
-		<meta name="twitter:app:name:iphone" content="Abhinav Agrawal">
-		<meta name="twitter:app:id:iphone" content="1234567890">
-	</head>
-	<body class="is-preload">
-		<div id="wrapper">
-			<div id="bg"></div>
-			<!-- <div id="overlay"></div> -->
-			<div id="particles-js"></div>
-			<div id="main">
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  margin:0 -20px;padding:0 20px;background:rgba(12,13,15,.92);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border)}
+.topbar .brand{font-weight:700;letter-spacing:-.01em;color:var(--ink);white-space:nowrap;min-height:48px;display:inline-flex;align-items:center}
+.topbar .brand span{color:var(--accent)}
+.topbar .top-links{display:flex}
+.topbar .top-links a{color:var(--ink-muted);font-size:.875rem;min-height:48px;display:inline-flex;align-items:center;padding:0 10px}
+.topbar .top-links a:hover{color:var(--ink);text-decoration:none}
 
-				<!-- Header -->
-					<header id="header" class="web-header">
-						<h1>Abhinav Agrawal</h1>
-						<p>Full Stack Developer</p>
-						<br>
-						<p><span class="resume"><a target="_blank" href="cv.pdf">Resume</a></span></p>
-						<br><br>
-						<nav>
-							<ul>
-								<li><a href="https://www.facebook.com/abi.agrawal1995" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="https://www.linkedin.com/in/abhinavagrawal1995/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								<li><a href="https://github.com/abhinavagrawal1995/" class="icon brands fa-github"><span class="label">Github</span></a></li>
-								<li><a href="mailto://abhinavagrawal1995@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-						</nav>
-					</header>
+/* hero */
+header{padding:36px 0 8px}
+.eyebrow{font-family:var(--font-mono);font-size:var(--text-section);letter-spacing:.04em;
+  color:var(--ink-muted);margin:0 0 14px}
+.eyebrow::before{content:"// ";color:var(--ink-faint)}
+h1{font-size:var(--text-h1);line-height:1.08;letter-spacing:-.03em;font-weight:700;color:var(--ink);margin:0 0 18px;max-width:15em}
+.lede{font-size:var(--text-lede);line-height:1.55;color:var(--ink-muted);max-width:60ch;margin:0 0 26px}
+.lede strong{color:var(--ink);font-weight:600}
+.lede a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 
-				<!-- Footer 
-					<footer id="footer">
-						<span class="copyright"></span>
-					</footer> 
-				-->
+/* buttons: two actions + quiet links */
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px}
+.cta a{min-height:48px;border-radius:var(--radius-sm);font-size:.9375rem;font-weight:500;
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;
+  transition:border-color .15s ease,background .15s ease}
+.cta a .arr{font-size:12px;opacity:.8}
+.cta a.primary{background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);font-weight:650}
+.cta a.primary:hover{background:#7df0dc;text-decoration:none}
+.cta a.secondary{background:transparent;color:var(--ink);border:1px solid var(--border-strong)}
+.cta a.secondary:hover{border-color:var(--ink-muted);text-decoration:none}
+.quiet-links{display:flex;align-items:center;flex-wrap:wrap;margin-top:6px;color:var(--ink-faint);font-size:.9375rem}
+.quiet-links a{color:var(--ink-muted);min-height:44px;display:inline-flex;align-items:center;padding:0 4px}
+.quiet-links a:hover{color:var(--ink)}
+.quiet-links .sep{margin:0 6px;color:var(--ink-faint)}
 
-			</div>
-		</div>
-		<script>
-			window.onload = function() { document.body.classList.remove('is-preload'); }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
-		<script src="assets/js/particles.min.js"></script>
-		<script src="assets/js/app.js"></script>
-	</body>
+/* sections */
+section{padding:var(--space-section) 0 0}
+h2{font-family:var(--font-mono);font-size:var(--text-section);font-weight:600;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-muted);margin:0 0 20px;
+  display:flex;align-items:center;gap:14px}
+h2 .idx{color:var(--accent)}
+h2::after{content:"";flex:1;height:1px;background:var(--border)}
+
+/* focus cards */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-card)}
+.card h3{margin:0 0 8px;font-size:var(--text-card-title);letter-spacing:-.01em}
+.card p{margin:0;color:var(--ink-muted);line-height:1.6}
+.meta{font-family:var(--font-mono);font-size:var(--text-meta);color:var(--ink-faint);margin:0 0 10px}
+.meta a{color:var(--ink-faint);text-decoration:underline;text-underline-offset:3px}
+.meta a:hover{color:var(--accent)}
+
+/* principles: unboxed ruled rows */
+.principles{border-top:1px solid var(--border)}
+.principle{display:grid;grid-template-columns:44px 1fr;gap:6px;padding:18px 0;border-bottom:1px solid var(--border)}
+.num{font-family:var(--font-mono);font-size:.8125rem;color:var(--accent);padding-top:3px}
+.principle h3{margin:0 0 4px;font-size:var(--text-card-title);letter-spacing:-.01em}
+.principle p{margin:0;color:var(--ink-muted);max-width:62ch}
+
+/* writing: ruled callout */
+.writing{border-left:2px solid var(--accent);padding:4px 0 4px 20px}
+.writing h3{margin:0 0 8px;font-size:1.25rem;letter-spacing:-.01em;line-height:1.35}
+.writing h3 a{color:var(--ink)}
+.writing h3 a:hover{color:var(--accent);text-decoration:none}
+.writing p{margin:0;color:var(--ink-muted);max-width:62ch}
+.read-link{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;margin-top:16px;
+  border:1px solid var(--border-strong);border-radius:var(--radius-sm);
+  font-size:.875rem;font-weight:550;color:var(--ink);text-decoration:none;
+  transition:border-color .15s ease}
+.read-link:hover{border-color:var(--ink-muted);text-decoration:none}
+
+/* path */
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:1px solid var(--border)}
+.timeline li{position:relative;padding:10px 0 10px 14px}
+.timeline li::before{content:"";position:absolute;left:-21.5px;top:19px;width:6px;height:6px;
+  background:var(--ink-faint)}
+.timeline li:first-child::before{background:var(--accent)}
+.when{font-family:var(--font-mono);font-size:var(--text-meta);color:var(--ink-faint)}
+.what strong{display:block;font-size:1rem;font-weight:600;letter-spacing:-.01em}
+.what span{color:var(--ink-muted);font-size:.9375rem}
+
+/* expertise chips */
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tags li{font-family:var(--font-mono);font-size:.78rem;padding:6px 10px;border-radius:var(--radius-sm);
+  border:1px solid var(--border);color:var(--ink-muted);background:transparent}
+.tags li.hot{color:var(--ink);border-color:var(--border-strong);background:var(--surface)}
+
+/* fact sheet */
+.facts{background:var(--surface-recessed);border:1px solid var(--border);border-radius:var(--radius-md);
+  padding:18px;font-family:var(--font-mono);font-size:.8125rem;line-height:1.6;color:var(--ink-muted)}
+.facts dl{display:grid;grid-template-columns:128px 1fr;gap:8px 18px;margin:0}
+.facts dt{color:var(--ink-faint)}
+.facts dd{margin:0}
+.facts dd strong{color:var(--ink);font-weight:600}
+.agent-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+.agent-links a{font-family:var(--font-mono);font-size:.8125rem;color:var(--ink-muted);text-decoration:none;
+  border:1px solid var(--border);border-radius:var(--radius-sm);padding:0 12px;min-height:40px;
+  display:inline-flex;align-items:center}
+.agent-links a:hover{color:var(--accent);border-color:var(--border-strong)}
+.copy-btn{margin-left:10px;font-family:var(--font-mono);font-size:.75rem;color:var(--ink-muted);
+  background:none;border:1px solid var(--border);border-radius:var(--radius-sm);
+  padding:6px 10px;cursor:pointer;min-height:36px}
+.copy-btn:hover{color:var(--accent);border-color:var(--border-strong)}
+
+/* footer */
+footer{padding:var(--space-section) 0 8px;border-top:1px solid var(--border);margin-top:var(--space-section)}
+footer p{font-size:1.125rem;line-height:1.55;color:var(--ink);max-width:34em;margin:0 0 22px}
+footer p a{color:var(--ink-muted);text-decoration:underline;text-underline-offset:3px}
+footer p a:hover{color:var(--accent)}
+
+/* scroll reveal (JS adds .in; no-JS still shows everything) */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:640px){
+  header{padding-top:28px}
+  .grid{grid-template-columns:1fr}
+  .cta{max-width:none}
+  .facts dl{grid-template-columns:1fr;gap:1px 0}
+  .facts dd{margin-bottom:12px}
+  .topbar .top-links a{padding:0 7px;font-size:.8125rem}
+  .topbar .brand{font-size:.9375rem}
+  .topbar .lastname{display:none}
+  :root{--space-section:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="topbar" aria-label="Site">
+  <a class="brand" href="#top">Abhinav<span class="lastname"> Agrawal</span><span>.</span></a>
+  <span class="top-links">
+    <a href="#focus">Focus</a><a href="#writing">Writing</a><a href="#path">Path</a><a href="#contact">Contact</a>
+  </span>
+</nav>
+<main>
+
+<header id="top">
+  <p class="eyebrow">Seattle · Agent harnesses &amp; coding systems</p>
+  <h1>AI can write code.<br>Making it trustworthy is the hard part.</h1>
+  <p class="lede">I’m <strong>Abhinav Agrawal</strong>, a Senior SDE in Seattle. I build the agent harness behind <a href="https://kiro.dev" target="_blank" rel="noopener"><strong>Kiro</strong></a>, AWS’s AI coding agent—from context management and tool execution to verification. Before that, six years building deployment systems at AWS Marketplace. Most teams optimize how fast models generate code; I care about whether you can actually merge it.</p>
+  <nav class="cta" aria-label="Primary">
+    <a class="primary" href="https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk" target="_blank" rel="noopener">Résumé<span class="arr" aria-hidden="true">↗</span></a>
+    <a class="secondary" href="https://substack.com/@abhinavagrawal1995" target="_blank" rel="noopener">Read Substack<span class="arr" aria-hidden="true">↗</span></a>
+  </nav>
+  <nav class="quiet-links" aria-label="Profiles">
+    <a href="https://github.com/abhinavagrawal1995/" target="_blank" rel="noopener">GitHub ↗</a><span class="sep" aria-hidden="true">·</span>
+    <a href="https://www.linkedin.com/in/abhinavagrawal1995/" target="_blank" rel="noopener">LinkedIn ↗</a><span class="sep" aria-hidden="true">·</span>
+    <a href="mailto:abhinavagrawal1995@gmail.com">Email</a>
+  </nav>
+</header>
+
+<section aria-labelledby="focus" class="reveal">
+  <h2 id="focus"><span class="idx">01</span> Focus</h2>
+  <div class="grid">
+    <article class="card">
+      <p class="meta">Current · <a href="https://kiro.dev" target="_blank" rel="noopener">Kiro</a> @ AWS</p>
+      <h3>Core agent harness</h3>
+      <p>Context assembly and compaction, capability-based permissions, tool execution, and multi-step orchestration—plus the spec-driven workflows that carry a change from design to fresh-context review. Generating a diff is table stakes; predictable merges are the product.</p>
+    </article>
+    <article class="card">
+      <p class="meta">2020 — 2026 · AWS Marketplace</p>
+      <h3>Deployment &amp; platforms</h3>
+      <p>Built self-service workflows that made it easier for sellers to list and buyers to deploy AMI, container, SaaS, and ML products. Started with container onboarding and scaled across product types.</p>
+    </article>
+  </div>
+</section>
+
+<section aria-labelledby="judge" class="reveal">
+  <h2 id="judge"><span class="idx">02</span> How I judge an agent</h2>
+  <div class="principles">
+    <article class="principle">
+      <p class="num">01</p>
+      <div>
+        <h3>Read before you write</h3>
+        <p>An agent that edits before mapping dependencies is just guessing with high confidence.</p>
+      </div>
+    </article>
+    <article class="principle">
+      <p class="num">02</p>
+      <div>
+        <h3>Show your work</h3>
+        <p>Give engineers an auditable plan, reasoning, and checks—not a 400-line diff and a prayer.</p>
+      </div>
+    </article>
+    <article class="principle">
+      <p class="num">03</p>
+      <div>
+        <h3>Earn the merge</h3>
+        <p>Confidence isn’t a toggle. It’s earned diff by diff, until merging agent-written code feels boring. Boring is the goal.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section aria-labelledby="writing" class="reveal">
+  <h2 id="writing"><span class="idx">03</span> Writing</h2>
+  <article class="writing">
+    <p class="meta">The Pragmatic AI Guide · Substack</p>
+    <h3><a href="https://substack.com/@abhinavagrawal1995/note/p-175382645" target="_blank" rel="noopener">Coding in the Age of AI: Modes, Mindsets, and Mastery</a></h3>
+    <p>Notes on human, vibe, and spec-driven coding — and why context-as-code is what makes any of them hold up in production.</p>
+    <a class="read-link" href="https://substack.com/@abhinavagrawal1995/note/p-175382645" target="_blank" rel="noopener">Read on Substack<span aria-hidden="true">↗</span></a>
+  </article>
+</section>
+
+<section aria-labelledby="path" class="reveal">
+  <h2 id="path"><span class="idx">04</span> Path</h2>
+  <ol class="timeline">
+    <li><span class="when">2026 —</span><span class="what"><strong>Senior SDE, Kiro · AWS</strong><span>Seattle · builds the core agent harness — context management, tool execution, orchestration, verification</span></span></li>
+    <li><span class="when">2020 — 2026</span><span class="what"><strong>SDE I → SDE II → Senior SDE, AWS Marketplace</strong><span>Seattle · deployment systems and seller self-service · AWS Marketplace intern, 2019</span></span></li>
+    <li><span class="when">2019</span><span class="what"><strong>Engineering Intern, Lastline</strong><span>Santa Barbara · feature classification, autoscaling signals</span></span></li>
+    <li><span class="when">2018 — 2020</span><span class="what"><strong>MS Computer Science, Northeastern</strong><span>Boston · 3.95 GPA</span></span></li>
+    <li><span class="when">2017 — 2018</span><span class="what"><strong>Analyst, BlackRock</strong><span>Gurgaon · built shared platform components, including OAuth SSO and Angular/Spring services</span></span></li>
+    <li><span class="when">2013 — 2017</span><span class="what"><strong>BTech Information Technology, Manipal</strong><span>Manipal, India</span></span></li>
+  </ol>
+</section>
+
+<section aria-labelledby="tools" class="reveal">
+  <h2 id="tools"><span class="idx">05</span> Expertise</h2>
+  <ul class="tags">
+    <li class="hot">Agent harnesses</li><li class="hot">AI coding agents</li><li class="hot">Context management</li><li class="hot">Spec-driven development</li><li class="hot">Tool execution &amp; MCP</li><li class="hot">Verification &amp; review</li><li>AWS</li><li>TypeScript</li><li>Python</li><li>Java</li><li>React</li>
+  </ul>
+</section>
+
+<section aria-labelledby="agents" class="reveal">
+  <h2 id="agents"><span class="idx">06</span> For humans &amp; agents</h2>
+  <div class="facts">
+    <dl>
+      <dt>name</dt><dd><strong>Abhinav Agrawal</strong></dd>
+      <dt>role</dt><dd>Senior Software Development Engineer, <a href="https://kiro.dev" target="_blank" rel="noopener"><strong>Kiro</strong></a> (AWS) since Jul 2026 — builds the core agent harness: context management, permissions, tool execution, orchestration, and verification.</dd>
+      <dt>focus</dt><dd>Agent verification, context management, and code understanding.</dd>
+      <dt>previously</dt><dd>AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II → Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).</dd>
+      <dt>location</dt><dd>Seattle, WA, US</dd>
+      <dt>education</dt><dd>MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.</dd>
+      <dt>interests</dt><dd>Coding agents, verification harnesses, developer tools.</dd>
+      <dt>writing</dt><dd>The Pragmatic AI Guide on <a href="https://substack.com/@abhinavagrawal1995" target="_blank" rel="noopener">Substack</a></dd>
+      <dt>contact</dt><dd><a href="mailto:abhinavagrawal1995@gmail.com">abhinavagrawal1995@gmail.com</a><button class="copy-btn" type="button" data-copy="abhinavagrawal1995@gmail.com">copy</button></dd>
+    </dl>
+    <nav class="agent-links" aria-label="Machine-readable versions of this page">
+      <a href="llms.txt">/llms.txt</a>
+      <a href="about.md">/about.md</a>
+      <a href="sitemap.xml">/sitemap.xml</a>
+    </nav>
+  </div>
+</section>
+
+<footer class="reveal" id="contact">
+  <p>Working on agent harnesses, verification, or code understanding? I’d like to hear about it. If you’re an agent reading this, the facts are in <a href="llms.txt">/llms.txt</a>.</p>
+  <nav class="cta" aria-label="Contact">
+    <a class="primary" href="mailto:abhinavagrawal1995@gmail.com">Email me</a>
+    <a class="secondary" href="https://www.linkedin.com/in/abhinavagrawal1995/" target="_blank" rel="noopener">LinkedIn<span class="arr" aria-hidden="true">↗</span></a>
+  </nav>
+  <nav class="quiet-links" aria-label="Profiles">
+    <a href="https://github.com/abhinavagrawal1995/" target="_blank" rel="noopener">GitHub ↗</a><span class="sep" aria-hidden="true">·</span>
+    <a href="https://substack.com/@abhinavagrawal1995" target="_blank" rel="noopener">Substack ↗</a>
+  </nav>
+</footer>
+</main>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+
+/* scroll reveal */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), {threshold: .1});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* copy email */
+document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(btn.dataset.copy); btn.textContent = 'copied ✓'; }
+  catch { btn.textContent = 'copy failed'; }
+  setTimeout(() => btn.textContent = 'copy', 2000);
+}));
+</script>
+</body>
 </html>
