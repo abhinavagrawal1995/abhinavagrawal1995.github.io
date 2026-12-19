@@ -10,10 +10,10 @@ execution to verification. Before that, six years building deployment systems at
 AWS Marketplace. My focus is AI safety you can actually feel: systems that aren’t just safe in
 theory, but earn user trust in practice.
 
-- Email: abhinavagrawal1995@gmail.com
+- Email: pragmatictinkerer@gmail.com
 - GitHub: https://github.com/abhinavagrawal1995/
 - LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
-- Writing: The Pragmatic AI Guide — https://substack.com/@abhinavagrawal1995
+- Writing: The Pragmatic Tinker’s Guide to AI — https://substack.com/@pragmatictinkerer
 - Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
 - Website: https://abhinavagrawal1995.github.io/
 
@@ -43,8 +43,8 @@ scaled across product types.
 
 ## Writing
 
-The Pragmatic AI Guide (Substack):
-[Coding in the Age of AI: Modes, Mindsets, and Mastery](https://substack.com/@abhinavagrawal1995/note/p-175382645)
+The Pragmatic Tinker’s Guide to AI (Substack):
+[Coding in the Age of AI: Modes, Mindsets, and Mastery](https://substack.com/@pragmatictinkerer/note/p-175382645)
 — Notes on human, vibe, and spec-driven coding, and why context-as-code is what
 makes any of them hold up in production.
 
