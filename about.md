@@ -5,8 +5,8 @@ Seattle · Agent harnesses, reliability & verification
 I build the harnesses that keep coding agents predictable.
 
 I’m Abhinav Agrawal, a Senior SDE in Seattle. I work on the core agent harness behind
-[Kiro](https://kiro.dev), AWS’s AI coding agent. My day-to-day is context compaction,
-capability-based permissions, tool execution, and verification loops. Before this, I spent
+[Kiro](https://kiro.dev), AWS’s AI coding agent. My focus is spec-driven development, dedicated custom agents, deterministic
+tool design, and verification loops. Before this, I spent
 six years on deployment systems at AWS Marketplace. I’m focused on making autonomous
 coding systems inspectable, bounded, and safe to run on real repositories.
 
@@ -22,9 +22,9 @@ coding systems inspectable, bounded, and safe to run on real repositories.
 
 ### Core agent harness: Current · Kiro @ AWS
 
-Context assembly and compaction, capability-based permissions, tool execution, and
-multi-step orchestration. Spec-driven workflows carry a change from design to review
-in a fresh context.
+Spec-driven development, dedicated custom agents, deterministic tool design, and
+capability-based permissions, plus verification workflows that carry a change from
+design to review in a fresh context.
 
 ### Deployment & platforms: 2020–2026 · AWS Marketplace
 
@@ -67,15 +67,15 @@ makes any of them hold up in production.
 
 ## Expertise
 
-Agent harnesses · Capability-based permissions · Context compaction · Sandboxing ·
-Verification loops · Tool execution & MCP · Spec-driven development · AWS ·
+Agent harnesses · Spec-driven development · Custom agents · Deterministic tools ·
+Capability-based permissions · Sandboxing · Verification loops · Tool execution & MCP · AWS ·
 TypeScript · Python · Java · React
 
 ## Fact Sheet
 
 - Role: Senior Software Development Engineer, Kiro (AWS), since Jul 2026
-- Focus: Agent harnesses, reliability, capability-based permissions, sandboxing,
-  context compaction, verification
+- Focus: Spec-driven development, custom agents, deterministic tools, bounded
+  permissions, verification
 - Previously: AWS Marketplace deployment systems (Sep 2020 to 2026; SDE I to II to
   Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
 - Education: MS CS, Northeastern University (3.95 GPA); BTech, Manipal.
