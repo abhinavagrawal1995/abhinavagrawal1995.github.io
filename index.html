@@ -10,6 +10,8 @@
 <link rel="me" href="https://github.com/abhinavagrawal1995/">
 <link rel="me" href="https://www.linkedin.com/in/abhinavagrawal1995/">
 <link rel="me" href="https://substack.com/@pragmatictinkerer">
+<link rel="me" href="https://linktr.ee/pragmatictinkerer">
+<link rel="me" href="https://bsky.app/profile/pragmatictinkerer.bsky.social">
 <meta property="og:title" content="Abhinav Agrawal — AI safety, trust &amp; coding agents">
 <meta property="og:description" content="AI can write code. Making it trustworthy is the hard part.">
 <meta property="og:type" content="profile">
@@ -26,7 +28,14 @@
 <link rel="apple-touch-icon" href="favicon/apple-icon-180x180.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Person","@id":"https://abhinavagrawal1995.github.io/#abhinav","name":"Abhinav Agrawal","jobTitle":"Senior Software Development Engineer","worksFor":{"@type":"Organization","name":"Amazon Web Services","department":"Kiro"},"address":{"@type":"PostalAddress","addressLocality":"Seattle","addressRegion":"WA","addressCountry":"US"},"email":"mailto:pragmatictinkerer@gmail.com","image":"https://abhinavagrawal1995.github.io/avatar.jpg","url":"https://abhinavagrawal1995.github.io/","sameAs":["https://github.com/abhinavagrawal1995/","https://www.linkedin.com/in/abhinavagrawal1995/","https://substack.com/@pragmatictinkerer"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Northeastern University"},{"@type":"CollegeOrUniversity","name":"Manipal Institute of Technology"}],"knowsAbout":["AI safety","agent trust","agent harnesses","AI coding agents","context management","spec-driven development","tool execution and MCP","verification and review","code understanding","AWS","TypeScript","Python","Java","React"]},
+{"@type":"Person","@id":"https://abhinavagrawal1995.github.io/#abhinav","name":"Abhinav Agrawal","jobTitle":"Senior Software Development Engineer","worksFor":{"@type":"Organization","name":"Amazon Web Services","department":"Kiro"},"address":{"@type":"PostalAddress","addressLocality":"Seattle","addressRegion":"WA","addressCountry":"US"},"email":"mailto:pragmatictinkerer@gmail.com","image":"https://abhinavagrawal1995.github.io/avatar.jpg","url":"https://abhinavagrawal1995.github.io/","sameAs":["https://github.com/abhinavagrawal1995/","https://www.linkedin.com/in/abhinavagrawal1995/","https://substack.com/@pragmatictinkerer","https://linktr.ee/pragmatictinkerer","https://bsky.app/profile/pragmatictinkerer.bsky.social"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Northeastern University"},{"@type":"CollegeOrUniversity","name":"Manipal Institute of Technology"}],"knowsAbout":["AI safety","agent trust","agent harnesses","AI coding agents","context management","spec-driven development","tool execution and MCP","verification and review","code understanding","AWS","TypeScript","Python","Java","React"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What does Abhinav Agrawal work on?","acceptedAnswer":{"@type":"Answer","text":"Abhinav Agrawal is a Senior SDE in Seattle who, since July 2026, builds the core agent harness for Kiro, AWS's AI coding agent, as part of a team — context management, permissions, tool execution, orchestration, and verification."}},
+{"@type":"Question","name":"What is Abhinav Agrawal's focus?","acceptedAnswer":{"@type":"Answer","text":"AI safety and trust: building systems that are safe to run and verifiable enough for users to trust."}},
+{"@type":"Question","name":"Where did Abhinav Agrawal work before Kiro?","acceptedAnswer":{"@type":"Answer","text":"AWS Marketplace (September 2020 to 2026, SDE I to Senior SDE), building self-service workflows that made it easier for sellers to list and buyers to deploy AMI, container, SaaS, and ML products. Earlier: Lastline (2019) and BlackRock (2017-2018)."}},
+{"@type":"Question","name":"Where does Abhinav Agrawal write?","acceptedAnswer":{"@type":"Answer","text":"The Pragmatic Tinkerer's Guide to AI on Substack: https://pragmaticaiguide.substack.com"}},
+{"@type":"Question","name":"How can I contact Abhinav Agrawal?","acceptedAnswer":{"@type":"Answer","text":"Email pragmatictinkerer@gmail.com. All profiles: https://linktr.ee/pragmatictinkerer"}}
+]},
 {"@type":"WebSite","name":"Abhinav Agrawal","url":"https://abhinavagrawal1995.github.io/","author":{"@id":"https://abhinavagrawal1995.github.io/#abhinav"}}
 ]}
 </script>
@@ -88,7 +97,8 @@ h1{font-size:var(--text-h1);line-height:1.08;letter-spacing:-.03em;font-weight:7
 .lede a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
 
 /* buttons: two actions + quiet links */
-.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px}
+.cta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:520px}
+@media (max-width:640px){.cta{grid-template-columns:1fr 1fr}.cta a.primary{grid-column:1/-1}}
 .cta a{min-height:48px;border-radius:var(--radius-sm);font-size:.9375rem;font-weight:500;
   display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;
   transition:border-color .15s ease,background .15s ease}
@@ -216,12 +226,13 @@ footer p a:hover{color:var(--accent)}
   <p class="lede">I’m <strong>Abhinav Agrawal</strong>, a Senior SDE in Seattle. I build the agent harness behind <a href="https://kiro.dev" target="_blank" rel="noopener"><strong>Kiro</strong></a>, AWS’s AI coding agent—from context management and tool execution to verification. Before that, six years building deployment systems at AWS Marketplace. My focus is AI safety you can actually feel: systems that aren’t just safe in theory, but earn user trust in practice.</p>
   <nav class="cta" aria-label="Primary">
     <a class="primary" href="https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk" target="_blank" rel="noopener">Résumé<span class="arr" aria-hidden="true">↗</span></a>
-    <a class="secondary" href="https://substack.com/@pragmatictinkerer" target="_blank" rel="noopener">Read Substack<span class="arr" aria-hidden="true">↗</span></a>
+    <a class="secondary" href="https://pragmaticaiguide.substack.com" target="_blank" rel="noopener">Writing<span class="arr" aria-hidden="true">↗</span></a>
+    <a class="secondary" href="mailto:pragmatictinkerer@gmail.com">Contact</a>
   </nav>
   <nav class="quiet-links" aria-label="Profiles">
     <a href="https://github.com/abhinavagrawal1995/" target="_blank" rel="noopener">GitHub ↗</a><span class="sep" aria-hidden="true">·</span>
-    <a href="https://www.linkedin.com/in/abhinavagrawal1995/" target="_blank" rel="noopener">LinkedIn ↗</a><span class="sep" aria-hidden="true">·</span>
-    <a href="mailto:pragmatictinkerer@gmail.com">Email</a>
+    <a href="https://pragmaticaiguide.substack.com" target="_blank" rel="noopener">Substack ↗</a><span class="sep" aria-hidden="true">·</span>
+    <a href="https://linktr.ee/pragmatictinkerer" target="_blank" rel="noopener">Linktree ↗</a>
   </nav>
 </header>
 
@@ -319,6 +330,17 @@ footer p a:hover{color:var(--accent)}
   </div>
 </section>
 
+<section aria-labelledby="faq" class="reveal">
+  <h2 id="faq"><span class="idx">07</span> FAQ</h2>
+  <div class="principles">
+    <article class="principle"><p class="num">Q</p><div><h3>What does Abhinav work on?</h3><p>Since July 2026, he builds the core agent harness for Kiro, AWS’s AI coding agent, as part of a team — context management, permissions, tool execution, orchestration, and verification.</p></div></article>
+    <article class="principle"><p class="num">Q</p><div><h3>What is his focus?</h3><p>AI safety and trust: systems that are safe to run and verifiable enough for users to trust.</p></div></article>
+    <article class="principle"><p class="num">Q</p><div><h3>Where did he work before?</h3><p>AWS Marketplace, September 2020 to 2026 (SDE I to Senior SDE), on self-service workflows for sellers listing and buyers deploying AMI, container, SaaS, and ML products. Earlier: Lastline (2019), BlackRock (2017–2018).</p></div></article>
+    <article class="principle"><p class="num">Q</p><div><h3>Where does he write?</h3><p><a href="https://pragmaticaiguide.substack.com" target="_blank" rel="noopener">The Pragmatic Tinkerer's Guide to AI</a> on Substack.</p></div></article>
+    <article class="principle"><p class="num">Q</p><div><h3>How do I contact him?</h3><p><a href="mailto:pragmatictinkerer@gmail.com">pragmatictinkerer@gmail.com</a> · <a href="https://linktr.ee/pragmatictinkerer" target="_blank" rel="noopener">All profiles</a></p></div></article>
+  </div>
+</section>
+
 <footer class="reveal" id="contact">
   <p>Working on AI safety, agent trust, or verification? I’d like to hear about it. If you’re an agent reading this, the facts are in <a href="llms.txt">/llms.txt</a>.</p>
   <nav class="cta" aria-label="Contact">
@@ -327,7 +349,8 @@ footer p a:hover{color:var(--accent)}
   </nav>
   <nav class="quiet-links" aria-label="Profiles">
     <a href="https://github.com/abhinavagrawal1995/" target="_blank" rel="noopener">GitHub ↗</a><span class="sep" aria-hidden="true">·</span>
-    <a href="https://substack.com/@pragmatictinkerer" target="_blank" rel="noopener">Substack ↗</a>
+    <a href="https://pragmaticaiguide.substack.com" target="_blank" rel="noopener">Substack ↗</a><span class="sep" aria-hidden="true">·</span>
+    <a href="https://linktr.ee/pragmatictinkerer" target="_blank" rel="noopener">Linktree ↗</a>
   </nav>
 </footer>
 </main>
