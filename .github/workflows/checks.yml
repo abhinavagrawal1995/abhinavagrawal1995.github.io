@@ -1,0 +1,14 @@
+name: Site checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Content, sync, JSON-LD, and internal-link checks
+        run: python3 tools/check_site.py
