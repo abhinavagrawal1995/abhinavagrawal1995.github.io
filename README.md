@@ -1,4 +1,4 @@
-# Abhinav Agrawal — Portfolio
+# Abhinav Agrawal - Portfolio
 
 Personal portfolio of Abhinav Agrawal, Senior SDE in Seattle building the agent
 harness behind Kiro, AWS's AI coding agent.
