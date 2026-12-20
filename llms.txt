@@ -1,17 +1,23 @@
 # Abhinav Agrawal
 
-> Senior Software Development Engineer in Seattle. Builds the agent harness behind Kiro, AWS's AI coding agent — context management, tool execution, orchestration, and verification. Previously six years building deployment systems at AWS Marketplace.
+> Senior Software Development Engineer in Seattle. Works on the core agent harness behind Kiro, AWS's AI coding agent: context compaction, capability-based permissions, tool execution, and verification loops. Previously six years on deployment systems at AWS Marketplace.
 
-AI can write code. Making it trustworthy is the hard part.
+I build the harnesses that keep coding agents predictable.
 
 ## Fact Sheet
 
-- Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds the core agent harness: context management, permissions, tool execution, orchestration, and verification.
-- Focus: AI safety and trust — building systems that are safe to run and verifiable enough for users to trust.
-- Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II → Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
-- Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: AI safety, agent trust, verification harnesses, code understanding.
+- Role: Senior Software Development Engineer, Kiro (AWS), since Jul 2026
+- Focus: Agent harnesses, reliability, capability-based permissions, sandboxing, context compaction, verification
+- Previously: AWS Marketplace deployment systems (Sep 2020 to 2026; SDE I to II to Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017-2018).
+- Education: MS CS, Northeastern University (3.95 GPA); BTech, Manipal.
+- Interests: Code understanding, fresh-context review, deterministic checks for agent-written code
 - Location: Seattle, WA, US
+
+## How I judge an agent
+
+1. It maps dependencies before editing. Most bad agent diffs come from local myopia. If an agent patches a function without first checking its callers, types, and tests, the code might compile while quietly breaking an assumption two modules away.
+2. It exposes its state and permissions. When an agent runs shell commands or edits files, engineers need to see what it touched, why it chose that tool, and what it was allowed to access. Unbounded tool loops fail silently and waste trust fast.
+3. It verifies in a fresh context. The same context window that wrote a bug will usually talk itself into approving it. Useful coding agents separate generation from review, run deterministic checks, and hand the human a small, auditable diff.
 
 ## Links
 
@@ -20,6 +26,7 @@ AI can write code. Making it trustworthy is the hard part.
 - Kiro: https://kiro.dev
 - GitHub: https://github.com/abhinavagrawal1995/
 - LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
-- Writing: The Pragmatic Tinkerer’s Guide to AI (Substack) — https://substack.com/@pragmatictinkerer
+- Writing: The Pragmatic Tinkerer’s Guide to AI (Substack): https://pragmaticaiguide.substack.com
+- All profiles: https://linktr.ee/pragmatictinkerer
 - Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
 - Email: pragmatictinkerer@gmail.com
