@@ -1,0 +1,37 @@
+name: CI
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Required files
+        run: |
+          for f in index.html llms.txt about.md sitemap.xml robots.txt og.png avatar.jpg; do
+            test -s "$f" || { echo "Missing or empty: $f"; exit 1; }
+          done
+      - name: Banned terms
+        run: |
+          if grep -rniE 'compaction|\bTODO\b|\bTBD\b' index.html llms.txt about.md README.md; then
+            echo "Banned term found"; exit 1
+          fi
+      - name: Validate HTML
+        run: npx -y html-validate index.html
+      - name: Check markdown links
+        uses: JustinBeckwith/linkinator-action@v2
+        with:
+          paths: "*.md"
+          markdown: true
+          linksToSkip: "linkedin\\.com"
+      - name: SEO check
+        run: npx -y @capgo/seo-checker --dist . --output github --fail-on error
