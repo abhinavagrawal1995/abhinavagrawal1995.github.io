@@ -1,4 +1,6 @@
 # AI agents and search crawlers are welcome.
+# Machine-readable summary: https://abhinavagrawal1995.github.io/llms.txt
+# About (Markdown): https://abhinavagrawal1995.github.io/about.md
 User-agent: *
 Allow: /
 
