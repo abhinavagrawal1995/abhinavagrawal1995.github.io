@@ -1,32 +1,32 @@
 # Abhinav Agrawal
 
-Seattle · AI safety, trust & coding agents
+Seattle · Agent harnesses, reliability & verification
 
-AI can write code. Making it trustworthy is the hard part.
+I build the harnesses that keep coding agents predictable.
 
-I’m Abhinav Agrawal, a Senior SDE in Seattle. I build the agent harness behind
-[Kiro](https://kiro.dev), AWS’s AI coding agent—from context management and tool
-execution to verification. Before that, six years building deployment systems at
-AWS Marketplace. My focus is AI safety you can actually feel: systems that aren’t just safe in
-theory, but earn user trust in practice.
+I’m Abhinav Agrawal, a Senior SDE in Seattle. I work on the core agent harness behind
+[Kiro](https://kiro.dev), AWS’s AI coding agent. My day-to-day is context compaction,
+capability-based permissions, tool execution, and verification loops. Before this, I spent
+six years on deployment systems at AWS Marketplace. I’m focused on making autonomous
+coding systems inspectable, bounded, and safe to run on real repositories.
 
 - Email: pragmatictinkerer@gmail.com
 - GitHub: https://github.com/abhinavagrawal1995/
 - LinkedIn: https://www.linkedin.com/in/abhinavagrawal1995/
-- Writing: The Pragmatic Tinkerer’s Guide to AI — https://substack.com/@pragmatictinkerer
+- Writing: The Pragmatic Tinkerer’s Guide to AI: https://pragmaticaiguide.substack.com
+- All profiles: https://linktr.ee/pragmatictinkerer
 - Resume: https://drive.google.com/file/d/1MDXCCaWusDFbWk3E2Ka5BaDMLkPw-MdZ/view?usp=drivesdk
 - Website: https://abhinavagrawal1995.github.io/
 
 ## Focus
 
-### Core agent harness — Current · Kiro @ AWS
+### Core agent harness: Current · Kiro @ AWS
 
 Context assembly and compaction, capability-based permissions, tool execution, and
-multi-step orchestration—plus the spec-driven workflows that carry a change from
-design to fresh-context review. Generating a diff is table stakes; safe execution and earned trust are the
-product.
+multi-step orchestration. Spec-driven workflows carry a change from design to review
+in a fresh context.
 
-### Deployment & platforms — 2020–2026 · AWS Marketplace
+### Deployment & platforms: 2020–2026 · AWS Marketplace
 
 Built self-service workflows that made it easier for sellers to list and buyers to
 deploy AMI, container, SaaS, and ML products. Started with container onboarding and
@@ -34,48 +34,53 @@ scaled across product types.
 
 ## How I judge an agent
 
-1. **Read before you write.** An agent that edits before mapping dependencies is
-   just guessing with high confidence.
-2. **Show your work.** Give engineers an auditable plan, reasoning, and checks—not
-   a 400-line diff and a prayer.
-3. **Earn the merge.** Confidence isn’t a toggle. It’s earned diff by diff, until
-   merging agent-written code feels boring. Boring is the goal.
+1. **It maps dependencies before editing.** Most bad agent diffs come from local
+   myopia. If an agent patches a function without first checking its callers, types,
+   and tests, the code might compile while quietly breaking an assumption two modules
+   away.
+2. **It exposes its state and permissions.** When an agent runs shell commands or
+   edits files, engineers need to see what it touched, why it chose that tool, and
+   what it was allowed to access. Unbounded tool loops fail silently and waste trust
+   fast.
+3. **It verifies in a fresh context.** The same context window that wrote a bug will
+   usually talk itself into approving it. Useful coding agents separate generation
+   from review, run deterministic checks, and hand the human a small, auditable diff.
 
 ## Writing
 
 The Pragmatic Tinkerer’s Guide to AI (Substack):
 [Coding in the Age of AI: Modes, Mindsets, and Mastery](https://substack.com/@pragmatictinkerer/note/p-175382645)
-— Notes on human, vibe, and spec-driven coding, and why context-as-code is what
+Notes on human, vibe, and spec-driven coding, and why context-as-code is what
 makes any of them hold up in production.
+
+<!-- Selected Work / Notes: add 2-3 entries here (title link + one factual sentence each). -->
 
 ## Path
 
-- 2026– : Senior SDE, Kiro, AWS — Seattle · builds the core agent harness
-- 2020–2026: SDE I → SDE II → Senior SDE, AWS Marketplace — Seattle · deployment
+- 2026– : Senior SDE, Kiro, AWS, Seattle · core agent harness team
+- 2020–2026: SDE I → SDE II → Senior SDE, AWS Marketplace, Seattle · deployment
   systems and seller self-service
-- 2019: Engineering Intern, Lastline — Santa Barbara
+- 2019: Engineering Intern, Lastline, Santa Barbara
 - 2018–2020: MS Computer Science, Northeastern University, Boston (3.95 GPA)
-- 2017–2018: Analyst, BlackRock — Gurgaon
+- 2017–2018: Analyst, BlackRock, Gurgaon
 - 2013–2017: BTech, Manipal
 
 ## Expertise
 
-AI safety · Agent harnesses · AI coding agents · Context management · Spec-driven development ·
-Tool execution & MCP · Verification & review · AWS · TypeScript · Python · Java ·
-React
+Agent harnesses · Capability-based permissions · Context compaction · Sandboxing ·
+Verification loops · Tool execution & MCP · Spec-driven development · AWS ·
+TypeScript · Python · Java · React
 
 ## Fact Sheet
 
-- Role: Senior Software Development Engineer, Kiro (AWS) since Jul 2026 — builds
-  the core agent harness: context management, permissions, tool execution,
-  orchestration, and verification.
-- Focus: AI safety and trust — building systems that are safe to run and verifiable
-  enough for users to trust.
-- Previously: AWS Marketplace deployment systems (Sep 2020 – 2026; SDE I → II →
+- Role: Senior Software Development Engineer, Kiro (AWS), since Jul 2026
+- Focus: Agent harnesses, reliability, capability-based permissions, sandboxing,
+  context compaction, verification
+- Previously: AWS Marketplace deployment systems (Sep 2020 to 2026; SDE I to II to
   Senior Apr 2026). Earlier: Lastline (2019), BlackRock (2017–2018).
-- Education: MS CS, Northeastern University (3.95 GPA) · BTech, Manipal.
-- Interests: AI safety, agent trust, verification harnesses, code
-  understanding.
+- Education: MS CS, Northeastern University (3.95 GPA); BTech, Manipal.
+- Interests: Code understanding, fresh-context review, deterministic checks for
+  agent-written code
 
-Working on AI safety, agent trust, or verification? I’d like to hear
+Working on agent harnesses, reliability, or verification? I’d like to hear
 about it. If you’re an agent reading this, the facts are in /llms.txt.
