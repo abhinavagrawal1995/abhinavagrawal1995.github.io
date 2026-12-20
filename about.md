@@ -32,19 +32,23 @@ Built self-service workflows that made it easier for sellers to list and buyers 
 deploy AMI, container, SaaS, and ML products. Started with container onboarding and
 scaled across product types.
 
-## How I judge an agent
+## Working with AI without getting burned
 
-1. **It maps dependencies before editing.** Most bad agent diffs come from local
-   myopia. If an agent patches a function without first checking its callers, types,
-   and tests, the code might compile while quietly breaking an assumption two modules
-   away.
-2. **It exposes its state and permissions.** When an agent runs shell commands or
-   edits files, engineers need to see what it touched, why it chose that tool, and
-   what it was allowed to access. Unbounded tool loops fail silently and waste trust
-   fast.
-3. **It verifies in a fresh context.** The same context window that wrote a bug will
-   usually talk itself into approving it. Useful coding agents separate generation
-   from review, run deterministic checks, and hand the human a small, auditable diff.
+At work I build coding agent harnesses. Outside of work I write about walking the line:
+getting real leverage from AI without handing over your keys or trusting hallucinations.
+
+1. **Agree on the spec before letting it generate.** Hallucinations get expensive when
+   they hide inside a 500-line diff. Laying out requirements, edge cases, and
+   constraints in plain text first lets you spot a wrong assumption before any code
+   exists.
+2. **Keep agents narrow to protect privacy and blast radius.** Handing a general-purpose
+   agent broad access to your files, accounts, or keys invites silent leaks and approval
+   fatigue. Dedicated agents built for one job make it obvious what data they can see
+   and what they are allowed to touch.
+3. **Push repeatable work into deterministic tools.** Asking a model to improvise shell
+   commands or parse raw output invites hallucinated flags and quiet failures. Put
+   validation, file updates, and checks into small, inspectable code so the model only
+   handles judgment and routing.
 
 ## Writing
 
